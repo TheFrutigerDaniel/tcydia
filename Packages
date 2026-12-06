@@ -52,3 +52,24 @@ MD5sum: ddca7192ef0b3daac9ddc2ac253479ba
 SHA1: 4b1c3c99ea210bd56edb3688e6edceb6630d702a
 SHA256: 06add30d8af0f0cffcc20fe9aac0eae1de6954b061f400488a99c7e07c81c4b0
 
+Package: org.awg.ios6
+Name: AmneziaWG
+Version: 0.7.0
+Architecture: iphoneos-arm
+Description: AmneziaWG 3.1 (obfuscated WireGuard) VPN for iOS 6. System-wide tunnel with a simple app: import a .conf, tap Connect. Stock VPN icon in the status bar.
+Maintainer: TCD
+Author: TCD
+Section: Networking
+Homepage: https://github.com/TheFrutigerDaniel/awg-ios6
+Depends: firmware (>= 6.0), mobilesubstrate, libstatusbar
+Conflicts: org.awg.ios8
+Replaces: org.awg.ios8
+Tag: purpose::uikit, role::enduser
+Icon: file:///Applications/AmneziaWG.app/Icon-72.png
+Depiction: https://thefrutigerdaniel.github.io/tcydia/depictions/org.awg.ios6.html
+Filename: debs/org.awg.ios6_0.7.0_iphoneos-arm.deb
+Size: 176450
+MD5sum: 4676127a503440a8995a0de3654f83e3
+SHA1: 63e1d2f8df3800fd97a9259eb4b914d9eea5dd78
+SHA256: 75ca7532fad3f01b9971013bdeb57cd3fd6d1c6cca1b6eaee4cc787c55abd89f
+

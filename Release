@@ -6,16 +6,16 @@ Codename: ios
 Architectures: iphoneos-arm
 Components: main
 Description: tcydia — https://thefrutigerdaniel.github.io/tcydia
-Date: Sun, 06 Dec 2026 10:38:39 UTC
+Date: Sun, 06 Dec 2026 12:58:12 UTC
 MD5Sum:
- 1f0a2875c24b8bc587142304e7ccf4fd 2099 Packages
- c3257a64dc7b653830b88bc575ab0d9b 996 Packages.bz2
- 87449bbba201704bac73234a41aa5a5a 821 Packages.gz
+ 068eb55c871edc5c7e34182c1205f85e 2951 Packages
+ cdbc07486627be4e9c2b75a3650f3527 1197 Packages.bz2
+ bbbd4d7b80ae536d026ecb7a061a41df 1000 Packages.gz
 SHA1:
- e1173b19e42c81629e4d77d04589e3f24c55346a 2099 Packages
- b3f47d2625f23e1497f945629be1854535a7f281 996 Packages.bz2
- b414743147a0c36671699a8c205e836037ac935c 821 Packages.gz
+ d18972b47adcd3ee6a37bce024deec4d27814650 2951 Packages
+ aad438b426cf2ee4de57c4d8ba8dc9a582c93b65 1197 Packages.bz2
+ a79028172c179c21a843b187e0a5b75a4a31244f 1000 Packages.gz
 SHA256:
- 6a580554470f5c24e97c7db18c1ea62c9d9f97bfa3a16ef9e20a90bd2318b16a 2099 Packages
- 6a0aa3ab8e38766cf69d53939b720752f176929524e8da8d18d9806ddcff62de 996 Packages.bz2
- e5266368f30c5cc478927566dab65ebe1c4aa9b5e811bb6d16541a326259a4b4 821 Packages.gz
+ dd96232a6c3bf242eea7e52bf5824a980ca7f03f3e66af548281031a5c0fc6f1 2951 Packages
+ ea8055e484bffdab20e5c899c07fd2f5edc901400691338dbf7e7eb9f5464ba9 1197 Packages.bz2
+ 55d6a28a380d3aa3ea2bcdcb906987c20697342ae0f816dc8671787e284df494 1000 Packages.gz
