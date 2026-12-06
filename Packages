@@ -7,6 +7,7 @@ Maintainer: awg-ios6
 Author: awg-ios6
 Section: Networking
 Depends: firmware (>= 6.0)
+Depiction: https://thefrutigerdaniel.github.io/tcydia/depictions/org.awg.ios6.html
 Filename: debs/org.awg.ios6_0.1.0_iphoneos-arm.deb
 Size: 88512
 MD5sum: d75c683abe51fc2d34871ff51cbd0c6b
@@ -25,6 +26,7 @@ Homepage: https://github.com/CHANGEME/awg-ios6
 Depends: firmware (>= 6.0)
 Tag: purpose::uikit, role::enduser
 Icon: file:///Applications/AmneziaWG.app/Icon-72.png
+Depiction: https://thefrutigerdaniel.github.io/tcydia/depictions/org.awg.ios6.html
 Filename: debs/org.awg.ios6_0.2.0_iphoneos-arm.deb
 Size: 140508
 MD5sum: 37eda0920792714ea2851e19bc303b20
@@ -43,29 +45,10 @@ Homepage: https://github.com/CHANGEME/awg-ios6
 Depends: firmware (>= 6.0), mobilesubstrate, libstatusbar
 Tag: purpose::uikit, role::enduser
 Icon: file:///Applications/AmneziaWG.app/Icon-72.png
+Depiction: https://thefrutigerdaniel.github.io/tcydia/depictions/org.awg.ios6.html
 Filename: debs/org.awg.ios6_0.5.3_iphoneos-arm.deb
 Size: 170356
 MD5sum: ddca7192ef0b3daac9ddc2ac253479ba
 SHA1: 4b1c3c99ea210bd56edb3688e6edceb6630d702a
 SHA256: 06add30d8af0f0cffcc20fe9aac0eae1de6954b061f400488a99c7e07c81c4b0
-
-Package: org.awg.ios6
-Name: AmneziaWG
-Version: 0.6.4
-Architecture: iphoneos-arm
-Description: AmneziaWG 3.1 (obfuscated WireGuard) VPN for iOS 6. System-wide tunnel with a simple app: import a .conf, tap Connect. Uses the stock VPN status indicator.
-Maintainer: TCD
-Author: TCD
-Section: Networking
-Homepage: https://github.com/TheFrutigerDaniel/awg-ios6
-Depends: firmware (>= 6.0), mobilesubstrate
-Conflicts: org.awg.ios8
-Replaces: org.awg.ios8
-Tag: purpose::uikit, role::enduser
-Icon: file:///Applications/AmneziaWG.app/Icon-72.png
-Filename: debs/org.awg.ios6_0.6.4_iphoneos-arm.deb
-Size: 162506
-MD5sum: 693f2335979f2ceebdb3ffad8922a3e2
-SHA1: 38ac075ae20c0bca6c91d54795aeb7ae236ca38a
-SHA256: 7e07c56b7505d88cf9a1012502704a14d42d4af439af79ae7f74ec62032d2379
 
